@@ -8,7 +8,7 @@
 // vendored make.fun library.
 //
 // Screenshots live in the repository as text: each screenshots/<name>.jpg
-// has a single-line base64 twin, screenshots/<name>.jpg.b64, and the .b64
+// has a single-line base64 twin, shots-src/<name>.jpg.b64, and the .b64
 // is what gets decoded into the output so the repository stays text-only
 // while the handed-in screenshots are the exact JPEG bytes.
 //
@@ -39,7 +39,7 @@ cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 // Decode the base64 screenshot twins in name order; the first by name is
 // the cover. A .jpg without a twin is copied as-is, so the folder also
 // works if someone drops plain JPEGs in.
-const shotsIn = join(here, 'screenshots');
+const shotsIn = join(here, 'shots-src');
 const shotsOut = join(out, 'screenshots');
 mkdirSync(shotsOut, { recursive: true });
 const shotNames = existsSync(shotsIn)
